@@ -1,0 +1,61 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 600px;
+    background-color: rgb(228, 226, 223);
+}
+
+
+.top-container {
+    display: flex;
+    flex: 1;
+}
+
+.top-container .left-b1 {
+    flex: 1;
+    background-color: rgb(239, 173, 173);
+}
+
+.right-container {
+    display: flex;
+    flex: 2;
+    flex-direction: column;
+}
+
+.top-b2 {
+    flex: 1;
+    background-color: rgb(193, 193, 238);
+}
+
+.right-bottom {
+    display: flex;
+    flex: 1;
+}
+
+.left-b3 {
+    flex: 1;
+    background-color: rgb(191, 229, 153);
+
+}
+
+.right-b4 {
+
+    flex: 1;
+    background-color: rgb(58, 60, 56);
+}
+
+.bottom-container {
+    display: flex;
+    flex: 1;
+}
+
+.left-b5 {
+    flex: 1;
+    background-color: rgb(142, 19, 19);
+}
+
+.right-b6 {
+    flex: 1;
+    background-color: rgb(83, 73, 73);
+}
